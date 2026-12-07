@@ -5,7 +5,7 @@ Qwen 4 35B A3B 模型 正式开源了！作为新一代开源大语言模型，�
 
 本地部署工具:在本地部署最新开源的 Qwen 4 35B A3B 模型，可选择的软件非常多，比如 你可以使用 llmam.cpp、 Ollama、LMstudio、Strata、但使用 Locmodel 更方便也更容易上手操作关键是它是支持越狱模型的，无论是直接导入下载好的模型还是，还是在线下载都可以，非常方便！
 
-整合包：
+整合包：链接：https://pan.quark.cn/s/b8cda1310c51?pwd=mdz1
 整合包里面只下载了：mmproj-BF16.gguf视觉模型，Qwen4-35B-A3B-Uncensored-AD-IQ4_XS.gguf越狱模型。你这边显存如果没这么高可以选择下载越狱最量化版，Qwen4-35B-A3B-Uncensored-AD-IQ2_XS.gguf。如果你的显存过低可以使用官方版的最轻量化版。
 
 Locmodel 官方下载：locmodel.com （模型建议自己下载然后导入）
