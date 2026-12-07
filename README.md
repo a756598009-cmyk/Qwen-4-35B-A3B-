@@ -14,3 +14,4 @@ Locmodel 官方下载：locmodel.com （模型建议自己下载然后导入）
 官方版：https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/main
 越狱版:https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF/tree/main
 
+QQ群：1004252344
